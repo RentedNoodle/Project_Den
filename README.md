@@ -160,3 +160,9 @@ Den is built on and informed by open work. These are references and lineage, not
 ## License
 
 BSD 3-Clause. See [`LICENSE`](LICENSE).
+
+## Snapshots
+
+After a branch-to-tag migration, regenerate `TAGS.md`; it is the only readable index of tagged
+snapshots. Tags are the record - a deleted branch is recoverable with `git fetch --tags` then
+`git checkout backup/<name>`, but only if the tag list is written down somewhere a human reads.
